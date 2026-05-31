@@ -98,10 +98,12 @@ research program, without a declared methodology, the corpus builds
 itself.
 
 That corpus is the first ingredient of something that previously was
-structurally impossible: matching based not on what people *say* they
-are (LinkedIn, profiles, surveys) but on what people *actually think
-when they work on what's theirs*. It's qualitatively different
-information, not incremental. And it exists.
+structurally impossible: matching not by what people *say* they are
+(the curated LinkedIn version, the resume, the polished interview
+answer) but by **the topology of how they actually solve problems** —
+what they wrestle with, what objections they consider and discard,
+what surprises them, what they keep returning to. It's qualitatively
+different information, not incremental. And it exists.
 
 ## The Pieces Are Already Here
 
@@ -230,6 +232,20 @@ decentralized information (it didn't produce "the new Britannica but
 bigger," it produced distributed Wikipedia and direct search) than to
 how iPhone decentralized Nokia (it produced new American centers).
 
+Worth being precise about what decentralizes and what doesn't. A
+matching platform or protocol will likely still have owners — someone
+runs the infrastructure, someone maintains the standards, someone
+captures part of the value at the routing layer. What decentralizes
+isn't the routing layer itself but **the value generation and the
+location of human capital that the routing connects**. The physical
+gatekeeping function dissolves even if a digital router facilitates
+the new connections. That's a different topology of power than
+previous disruptions produced: the platform layer may consolidate
+around a routing function, but the substantive work — creation,
+expertise, community-building, mentorship, collaboration — becomes
+geographically distributable in ways that weren't possible before.
+The owner of the road is no longer the owner of where people go.
+
 ## The Structural Inevitability
 
 If you accept the previous premises, the conclusion becomes
@@ -311,24 +327,20 @@ what things, **how do I position myself?***
 Some ways to start thinking about it, without these being either
 complete or prescriptive:
 
-- What of the work I do today will be more visible when visibility
-  stops depending on geography?
-- What of my work matters only because my current network is
-  geographically proximate, and what matters independent of that?
-- What collaborations that can't happen today (because I can't find
-  the right people) could happen if matching qualitatively
+- What collaborations that can't happen today, because you can't
+  find the right people, could happen if matching qualitatively
   improved?
-- What body of public work do I leave available so someone with
-  improved matching can find me when they look?
-- What do I tell younger people I mentor about how to think about
-  their own positioning?
-- What institutions (academic, professional, community) am I part
-  of that could position themselves better by naming this change
-  before it becomes obvious?
-- If I have children or grandchildren, what optionality am I
+- What body of public work are you leaving available so someone
+  with improved matching can find you when they look?
+- What do you tell younger people you mentor about how to think
+  about their own positioning?
+- What institutions — academic, professional, community — are you
+  part of that could position themselves better by naming this
+  change before it becomes obvious?
+- If you have children or grandchildren, what optionality are you
   building for them for a world whose structure is different from
   the current one?
-- What do I assume as permanent that is actually only the current
+- What do you assume as permanent that is actually only the current
   state of a matching mechanism about to change?
 
 There are no single correct answers. There are answers that belong
